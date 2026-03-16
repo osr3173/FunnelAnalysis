@@ -1,0 +1,50 @@
+## Data / outputs (keep local, don't commit)
+data/
+datasets/
+dataset/
+raw/
+processed/
+output/
+outputs/
+results/
+logs/
+log/
+tmp/
+temp/
+cache/
+
+## Common data file types
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.avro
+*.jsonl
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.sqlite
+*.db
+
+## Archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.bz2
+*.zst
+
+## Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+## OS
+.DS_Store
+Thumbs.db
